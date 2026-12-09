@@ -1,0 +1,13 @@
+{
+  "public": {
+    "buildId": "9d6b7757",
+    "asset": "app.9d6b7757.js",
+    "html": "dist/index.html"
+  },
+  "ops": {
+    "buildId": "2cfed659",
+    "asset": "ops.2cfed659.js",
+    "html": "dist-ops/index.html"
+  },
+  "generatedAt": "2026-12-09T07:53:31.542Z"
+}

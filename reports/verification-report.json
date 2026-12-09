@@ -1,0 +1,677 @@
+{
+  "checks": [
+    {
+      "name": "station list rendered",
+      "ok": true,
+      "detail": {
+        "stations": [
+          "ST-01",
+          "ST-02",
+          "ST-03",
+          "ST-04",
+          "ST-07",
+          "ST-08"
+        ]
+      }
+    },
+    {
+      "name": "suspended station shown as 停运",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "normal reservation accepted",
+      "ok": true,
+      "detail": {
+        "s1": "已受理"
+      }
+    },
+    {
+      "name": "normal reservation shows receipt",
+      "ok": true,
+      "detail": {
+        "receiptNo": "RCPT-00001"
+      }
+    },
+    {
+      "name": "duplicate confirm is detected, not duplicated",
+      "ok": true,
+      "detail": {
+        "id1": "RES-09427C09",
+        "id2": "RES-09427C09",
+        "duplicate": true
+      }
+    },
+    {
+      "name": "suspended-station reservation is refused",
+      "ok": true,
+      "detail": {
+        "refused": "未受理"
+      }
+    },
+    {
+      "name": "refusal shows usable business explanation",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "refusal offers return-to-list",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "receipt-failure reservation is accepted",
+      "ok": true,
+      "detail": {
+        "s2": "已受理"
+      }
+    },
+    {
+      "name": "receipt-failure shows usable explanation, no receipt",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "receipt-failure offers return-to-list",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "two distinct browser faults captured",
+      "ok": true,
+      "detail": {
+        "f1": "EVT-2j5bgeqi-mxfu02x1",
+        "f2": "EVT-puzu4zm8-mxfu030q"
+      }
+    },
+    {
+      "name": "both failure classes resolve to the SAME public artifact coordinate",
+      "ok": true,
+      "detail": {
+        "a": [
+          1,
+          2679
+        ],
+        "b": [
+          1,
+          2679
+        ]
+      }
+    },
+    {
+      "name": "fault carries public artifact identity matching build",
+      "ok": true,
+      "detail": {
+        "asset": "app.9d6b7757.js",
+        "buildId": "9d6b7757"
+      }
+    },
+    {
+      "name": "prefixed deployment accepts reservation",
+      "ok": true,
+      "detail": {
+        "prefStatus": "已受理"
+      }
+    },
+    {
+      "name": "prefixed receipt lookup works",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "passenger lookup UI shows the receipt",
+      "ok": true,
+      "detail": {
+        "lookupReceipt": "RCPT-00004"
+      }
+    },
+    {
+      "name": "root receipt lookup works",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "public script has no sourceMappingURL",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "public script has no internal/source path strings",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "source map is not served publicly",
+      "ok": true,
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "name": "error page leaks no source/paths/stack",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "ops script has no sourceMappingURL",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ops script has no internal source-map content inlined",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "ops source map is not served (404)",
+      "ok": true,
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "name": "ops error page leaks no source/paths/stack",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "public station response has no internal locator fields",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "public reservation response has no source/locator data",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "fault ingest ack is opaque (no locator echoed)",
+      "ok": true,
+      "detail": {
+        "ack": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "name": "ops API not reachable on public listener",
+      "ok": true,
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "name": "internal fault log not reachable publicly",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "internal locate succeeds for both failures",
+      "ok": true,
+      "detail": {
+        "results": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "both failures locate to the SAME original business source position",
+      "ok": true,
+      "detail": {
+        "orig1": {
+          "source": "../../src/passenger/app.js",
+          "line": 83,
+          "column": 17,
+          "name": null
+        },
+        "orig2": {
+          "source": "../../src/passenger/app.js",
+          "line": 83,
+          "column": 17,
+          "name": null
+        }
+      }
+    },
+    {
+      "name": "original source points at genuine passenger business file",
+      "ok": true,
+      "detail": {
+        "source": "../../src/passenger/app.js"
+      }
+    },
+    {
+      "name": "located line is a real business line",
+      "ok": true,
+      "detail": {
+        "lineText": "  const origin = new Error('reservation-outcome'); // captures the business position below"
+      }
+    },
+    {
+      "name": "locate reports internal material bytes read",
+      "ok": true,
+      "detail": {
+        "bytesRead": 18607
+      }
+    },
+    {
+      "name": "locate includes acceptance state for reconciliation",
+      "ok": true,
+      "detail": {
+        "r1": {
+          "status": "REJECTED",
+          "reason": "STATION_SUSPENDED",
+          "receiptSaveFailed": false,
+          "reissued": false
+        },
+        "r2": {
+          "status": "ACCEPTED",
+          "reason": null,
+          "receiptSaveFailed": true,
+          "reissued": false
+        }
+      }
+    },
+    {
+      "name": "refused reservation reconciled as REJECTED",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "receipt-failure reservation reconciled as ACCEPTED",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "handoff issued for accepted missing-receipt reservation",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "handoff has minimal material (token only, no source/locator bulk)",
+      "ok": true,
+      "detail": {
+        "tokenLen": 93
+      }
+    },
+    {
+      "name": "handoff material contains only continuation+location fields",
+      "ok": true,
+      "detail": {
+        "fields": [
+          "v",
+          "r",
+          "s",
+          "n"
+        ]
+      }
+    },
+    {
+      "name": "handoff material contains no source path or locator bytes",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "handoff refused for non-accepted reservation",
+      "ok": true,
+      "detail": {
+        "reason": "NOT_ACCEPTED"
+      }
+    },
+    {
+      "name": "successor verifies the exact reservation",
+      "ok": true,
+      "detail": {
+        "outcome": {
+          "ok": true,
+          "reissued": false,
+          "receiptNo": null,
+          "reservationId": "RES-20BA92BA",
+          "status": "ACCEPTED"
+        }
+      }
+    },
+    {
+      "name": "successor verify shows acceptance status",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "cold-open verify result visible within 5s",
+      "ok": true,
+      "detail": {
+        "ms": 25
+      }
+    },
+    {
+      "name": "successor reissues passenger receipt once",
+      "ok": true,
+      "detail": {
+        "re1": {
+          "ok": true,
+          "reissued": true,
+          "receiptNo": "RCPT-00003",
+          "reservationId": "RES-20BA92BA",
+          "status": "ACCEPTED"
+        }
+      }
+    },
+    {
+      "name": "reissued receipt is publicly retrievable",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "generated handoff link form (/) cold-verifies the exact reservation",
+      "ok": true,
+      "detail": {
+        "outcome": {
+          "ok": true,
+          "reissued": false,
+          "receiptNo": null,
+          "reservationId": "RES-D43E1249",
+          "status": "ACCEPTED"
+        }
+      }
+    },
+    {
+      "name": "second reissue on same handoff refused",
+      "ok": true,
+      "detail": {
+        "reason": "HANDOFF_ALREADY_USED"
+      }
+    },
+    {
+      "name": "concurrent reissue yields exactly one success",
+      "ok": true,
+      "detail": {
+        "outA": {
+          "ok": false,
+          "reason": "HANDOFF_ALREADY_USED"
+        },
+        "outB": {
+          "ok": true,
+          "reissued": true,
+          "receiptNo": "RCPT-00006",
+          "reservationId": "RES-496F0790",
+          "status": "ACCEPTED"
+        }
+      }
+    },
+    {
+      "name": "concurrent reissue produced exactly one actual reissue",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "race handoff cannot be used a second time",
+      "ok": true,
+      "detail": {
+        "reason": "HANDOFF_ALREADY_USED"
+      }
+    },
+    {
+      "name": "station mismatch refused",
+      "ok": true,
+      "detail": {
+        "reason": "STATION_MISMATCH"
+      }
+    },
+    {
+      "name": "station mismatch refuses reissue",
+      "ok": true,
+      "detail": {
+        "reason": "STATION_MISMATCH"
+      }
+    },
+    {
+      "name": "correct station still verifies after a rejected attempt",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "tampered handoff refused",
+      "ok": true,
+      "detail": {
+        "reason": "TAMPERED"
+      }
+    },
+    {
+      "name": "tampered handoff refuses reissue",
+      "ok": true,
+      "detail": {
+        "reason": "TAMPERED"
+      }
+    },
+    {
+      "name": "not-accepted reservation cannot get handoff",
+      "ok": true,
+      "detail": {
+        "reason": "NOT_ACCEPTED"
+      }
+    },
+    {
+      "name": "reservation A accepted with lost receipt",
+      "ok": true,
+      "detail": {
+        "status": "已受理",
+        "id": "RES-AE545833",
+        "hasReceipt": false
+      }
+    },
+    {
+      "name": "reservation B accepted with lost receipt",
+      "ok": true,
+      "detail": {
+        "status": "已受理",
+        "id": "RES-923D072C",
+        "hasReceipt": false
+      }
+    },
+    {
+      "name": "browser produced faults for both same-location reservations",
+      "ok": true,
+      "detail": {
+        "a": "EVT-402uw5r8-mxfu03y2",
+        "b": "EVT-2oi07875-mxfu045i"
+      }
+    },
+    {
+      "name": "both same-location failures share artifact coordinate",
+      "ok": true,
+      "detail": {
+        "a": [
+          1,
+          2679
+        ],
+        "b": [
+          1,
+          2679
+        ]
+      }
+    },
+    {
+      "name": "browser fault reservationIds match the two reservations",
+      "ok": true,
+      "detail": {
+        "evA": "RES-AE545833",
+        "A": "RES-AE545833",
+        "evB": "RES-923D072C",
+        "B": "RES-923D072C"
+      }
+    },
+    {
+      "name": "late copy of A is accepted-once-only (deduped)",
+      "ok": true,
+      "detail": {
+        "lateA": {
+          "ok": true,
+          "accepted": false,
+          "duplicate": true
+        }
+      }
+    },
+    {
+      "name": "normal reservation C accepted with receipt",
+      "ok": true,
+      "detail": {
+        "status": "已受理",
+        "id": "RES-15E09EA9",
+        "hasReceipt": true
+      }
+    },
+    {
+      "name": "rejected reservation D is not accepted",
+      "ok": true,
+      "detail": {
+        "status": "未受理",
+        "id": "RES-92249A1D",
+        "hasReceipt": false
+      }
+    },
+    {
+      "name": "two same-location reservations each independently locatable",
+      "ok": true,
+      "detail": {
+        "a": {
+          "line": 83,
+          "id": "RES-AE545833"
+        },
+        "b": {
+          "line": 83,
+          "id": "RES-923D072C"
+        }
+      }
+    },
+    {
+      "name": "both same-location reservations reconcile as ACCEPTED",
+      "ok": true,
+      "detail": {
+        "a": {
+          "status": "ACCEPTED",
+          "reason": null,
+          "receiptSaveFailed": true,
+          "reissued": false
+        },
+        "b": {
+          "status": "ACCEPTED",
+          "reason": null,
+          "receiptSaveFailed": true,
+          "reissued": false
+        }
+      }
+    },
+    {
+      "name": "duplicate copy counted exactly once (same event identity)",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "pending list contains both same-location reservations exactly once",
+      "ok": true,
+      "detail": {
+        "pendIds": [
+          "RES-AE545833",
+          "RES-923D072C"
+        ]
+      }
+    },
+    {
+      "name": "normal reservation C NOT listed as pending",
+      "ok": true,
+      "detail": {
+        "pendIds": [
+          "RES-AE545833",
+          "RES-923D072C"
+        ]
+      }
+    },
+    {
+      "name": "rejected reservation D NOT listed as pending",
+      "ok": true,
+      "detail": {
+        "pendIds": [
+          "RES-AE545833",
+          "RES-923D072C"
+        ]
+      }
+    },
+    {
+      "name": "record with substituted buildId is rejected",
+      "ok": true,
+      "detail": {
+        "reason": "UNKNOWN_ARTIFACT"
+      }
+    },
+    {
+      "name": "the other record still locates",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "line": 83
+      }
+    },
+    {
+      "name": "100-event sample total <= 64 KiB",
+      "ok": true,
+      "detail": {
+        "bytes": 26302,
+        "kib": "25.69"
+      }
+    },
+    {
+      "name": "public cold script <= 180 KiB",
+      "ok": true,
+      "detail": {
+        "bytes": 7691
+      }
+    },
+    {
+      "name": "ops cold script <= 180 KiB",
+      "ok": true,
+      "detail": {
+        "bytes": 6001
+      }
+    },
+    {
+      "name": "cold batch locate reports internal bytes read > 0",
+      "ok": true,
+      "detail": {
+        "bytesRead": 18607
+      }
+    },
+    {
+      "name": "batch locate resolves all non-substituted events",
+      "ok": true,
+      "detail": {
+        "failed": [
+          [
+            "EVT-402uw5r8-mxfu03y2",
+            "UNKNOWN_ARTIFACT"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "warm repeat reads 0 additional internal bytes",
+      "ok": true,
+      "detail": {
+        "bytesRead": 0
+      }
+    }
+  ],
+  "metrics": {
+    "locateBytesRead": 18607,
+    "locateMapBytes": 18607,
+    "coldOpenToVerifyMs": 25,
+    "reissuedReceiptNo": "RCPT-00003",
+    "reissuedReceiptNoPublic": "RCPT-00003",
+    "coldOpenRootLinkMs": 26,
+    "shareSampleBytes": 26302,
+    "publicScriptBytes": 7691,
+    "opsScriptBytes": 6001,
+    "batchLocateBytesRead": 18607,
+    "batchLocateCount": 3
+  },
+  "ok": true
+}

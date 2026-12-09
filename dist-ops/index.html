@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>值班内控台 · 故障核对与续办</title>
+<link rel="stylesheet" href="/ops/assets/ops.css" />
+</head>
+<body>
+<header class="topbar">
+  <h1>公益班车 · 值班内控台</h1>
+  <p class="tag">内部部署 · 故障定位 · 受理核对 · 接班续办</p>
+  <p id="build-info" class="build-info"></p>
+</header>
+
+<main>
+  <section>
+    <div class="sec-head">
+      <h2>故障定位</h2>
+      <button id="locate-all" type="button" class="primary">批量定位</button>
+    </div>
+    <div id="locate-summary" class="locate-summary" hidden></div>
+    <div id="fault-list" class="fault-list"></div>
+  </section>
+
+  <section>
+    <h2>待续办预约（已受理 · 回执丢失）</h2>
+    <div id="pending-list" class="pending-list"></div>
+  </section>
+
+  <section>
+    <h2>接班员本地入口</h2>
+    <form id="handoff-form" class="handoff-form">
+      <label>交接回执
+        <textarea id="handoff-token-input" rows="2" placeholder="粘贴交接回执"></textarea>
+      </label>
+      <label>本班站点编号
+        <input id="handoff-station" type="text" placeholder="如 ST-02" />
+      </label>
+      <button type="submit" class="primary">核验这笔预约</button>
+    </form>
+    <div id="handoff-result" class="handoff-result" hidden></div>
+  </section>
+</main>
+
+<script src="/ops/assets/ops.2cfed659.js"></script>
+</body>
+</html>

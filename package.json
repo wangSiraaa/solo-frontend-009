@@ -1,0 +1,16 @@
+{
+  "name": "welfare-shuttle-board",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server/start.mjs",
+    "verify": "node verify/e2e.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.0",
+    "playwright": "^1.65.2",
+    "source-map": "^0.7.4"
+  }
+}

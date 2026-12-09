@@ -1,0 +1,35 @@
+:root { --ink:#1b2733; --muted:#5b6b7b; --brand:#2563eb; --bg:#f4f7fb; --card:#fff; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif; color:var(--ink); background:var(--bg); }
+.topbar { padding:20px 24px; background:var(--brand); color:#fff; }
+.topbar h1 { margin:0; font-size:20px; }
+.topbar .tag { margin:4px 0 0; opacity:.85; font-size:13px; }
+main { max-width:640px; margin:0 auto; padding:24px 16px 64px; }
+section { margin-bottom:20px; }
+h2 { font-size:17px; margin:0 0 12px; }
+.notice { padding:10px 14px; border-radius:8px; background:#fff7e6; color:#8a5a00; border:1px solid #f0d7a0; }
+.notice.error { background:#fdeceb; color:#a12a22; border-color:#f1c2bd; }
+.station { display:flex; justify-content:space-between; align-items:center; width:100%; margin:8px 0; padding:14px 16px; background:var(--card); border:1px solid #dbe3ec; border-radius:10px; font-size:15px; cursor:pointer; text-align:left; }
+.station:hover { border-color:var(--brand); }
+.station.suspended { background:#fafafa; }
+.station .station-name small { color:var(--muted); font-weight:400; }
+.station .station-meta { color:var(--muted); }
+.station .outage { color:#b91c1c; }
+.panel-head { display:flex; align-items:baseline; gap:10px; }
+.remaining { font-weight:600; color:var(--brand); }
+label { display:block; margin:12px 0; font-size:14px; }
+input { width:100%; padding:10px; border:1px solid #cfd8e3; border-radius:8px; font-size:15px; margin-top:6px; }
+.actions { display:flex; gap:10px; margin-top:16px; }
+button.primary { background:var(--brand); color:#fff; border:0; padding:12px 20px; border-radius:9px; font-size:15px; cursor:pointer; }
+button.primary:disabled { opacity:.6; cursor:default; }
+button.ghost, .back { background:#fff; color:var(--ink); border:1px solid #cfd8e3; padding:12px 20px; border-radius:9px; font-size:15px; cursor:pointer; }
+.back { display:inline-block; margin-top:14px; }
+.status { font-size:16px; font-weight:700; }
+.status.accepted { color:#0f7a3d; }
+.status.rejected { color:#b91c1c; }
+.explain { font-size:14px; line-height:1.6; color:var(--ink); }
+.explain.warn { color:#8a5a00; }
+.receipt { background:#fff; border:1px solid #dbe3ec; border-radius:10px; padding:16px; }
+.receipt h3 { margin:0 0 10px; font-size:16px; }
+.receipt .row { display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px dashed #eef2f7; font-size:14px; }
+.receipt .row b { font-family:ui-monospace,Menlo,Consolas,monospace; }

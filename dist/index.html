@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<base href="/" id="site-base" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>公益班车 · 预约看板</title>
+<link rel="stylesheet" href="assets/app.css" />
+</head>
+<body>
+<header class="topbar">
+  <h1>公益班车预约看板</h1>
+  <p class="tag">请选择站点，查看余位并确认预约</p>
+</header>
+
+<main>
+  <section id="notice" class="notice" hidden></section>
+
+  <section id="station-panel">
+    <h2>站点列表</h2>
+    <div id="station-list" role="listbox" aria-label="站点列表"></div>
+  </section>
+
+  <section id="seat-panel" hidden>
+    <div class="panel-head">
+      <h2 id="station-title">站点</h2>
+      <span id="station-sub" class="sub"></span>
+    </div>
+    <p id="remaining" class="remaining"></p>
+    <label>出行人数
+      <input id="party-size" type="number" min="1" max="6" value="1" />
+    </label>
+    <label>乘客称呼
+      <input id="passenger-ref" type="text" maxlength="40" placeholder="可选" />
+    </label>
+    <div class="actions">
+      <button id="confirm-btn" type="button" class="primary">确认预约</button>
+      <button id="back-btn" type="button" class="ghost">返回</button>
+    </div>
+  </section>
+
+  <section id="result-panel" hidden>
+    <p id="result-status" class="status"></p>
+    <div id="result-body"></div>
+  </section>
+
+  <section id="lookup-panel">
+    <h2>查看回执 / 回查预约</h2>
+    <label>预约编号
+      <input id="lookup-id" type="text" placeholder="如 RES-XXXXXXXX" />
+    </label>
+    <button id="lookup-btn" type="button" class="ghost">回查</button>
+    <div id="lookup-result" hidden></div>
+  </section>
+</main>
+
+<script src="assets/app.9d6b7757.js"></script>
+</body>
+</html>

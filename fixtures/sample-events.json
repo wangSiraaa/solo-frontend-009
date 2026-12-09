@@ -1,0 +1,1202 @@
+[
+  {
+    "eventId": "EVT-0000-7b7269",
+    "kind": "reservation-refused",
+    "reservationId": "RES-0CEA9FDB",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0001-2c7639",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-B7092E22",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0002-1908f2",
+    "kind": "reservation-refused",
+    "reservationId": "RES-306C3C61",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0003-f8e41b",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-0346BF5E",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0004-71541f",
+    "kind": "reservation-refused",
+    "reservationId": "RES-1951C7F9",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0005-3ce054",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-34708274",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0006-2cffea",
+    "kind": "reservation-refused",
+    "reservationId": "RES-42AB0509",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0007-c51bfe",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-3C40BAF1",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0008-c7c13b",
+    "kind": "reservation-refused",
+    "reservationId": "RES-826BC723",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0009-d57abe",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-ACF6C365",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0010-211c8e",
+    "kind": "reservation-refused",
+    "reservationId": "RES-045DEF9E",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0011-4aed30",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-110FDCE3",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0012-cae635",
+    "kind": "reservation-refused",
+    "reservationId": "RES-B42BDFBB",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0013-bcc9d7",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-32FAC98B",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0014-e42cd4",
+    "kind": "reservation-refused",
+    "reservationId": "RES-E27B99AB",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0015-288e99",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-5788AEBC",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0016-c0e485",
+    "kind": "reservation-refused",
+    "reservationId": "RES-41DD0BA7",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0017-03201f",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-86878675",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0018-46c2a2",
+    "kind": "reservation-refused",
+    "reservationId": "RES-FBD83127",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0019-39b8b0",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-CE092204",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0020-93a9a2",
+    "kind": "reservation-refused",
+    "reservationId": "RES-2FCEB3A7",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0021-642e39",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-6A068514",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0022-eec2de",
+    "kind": "reservation-refused",
+    "reservationId": "RES-C6534517",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0023-407e07",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-485F008B",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0024-6485dc",
+    "kind": "reservation-refused",
+    "reservationId": "RES-E30959C3",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0025-10e2c0",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-E62C8950",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0026-92c8f4",
+    "kind": "reservation-refused",
+    "reservationId": "RES-1043649D",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0027-df465b",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-EF4B9FDE",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0028-288d2b",
+    "kind": "reservation-refused",
+    "reservationId": "RES-B96EE4C1",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0029-84951a",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-AD9B693B",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0030-43154a",
+    "kind": "reservation-refused",
+    "reservationId": "RES-B977B196",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0031-38e865",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-4CDA4A1F",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0032-0ad635",
+    "kind": "reservation-refused",
+    "reservationId": "RES-7C770B9E",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0033-cb0126",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-05226202",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0034-fddd51",
+    "kind": "reservation-refused",
+    "reservationId": "RES-B13563C7",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0035-39d599",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-4ED3EF83",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0036-6596d0",
+    "kind": "reservation-refused",
+    "reservationId": "RES-6B8E505F",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0037-854746",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-9921796B",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0038-373b39",
+    "kind": "reservation-refused",
+    "reservationId": "RES-CC1CAF4D",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0039-9649b8",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-465BEE0E",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0040-f07d8a",
+    "kind": "reservation-refused",
+    "reservationId": "RES-6578559A",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0041-719a8a",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-8DB5AE81",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0042-a07a21",
+    "kind": "reservation-refused",
+    "reservationId": "RES-EA4473BA",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0043-210fb6",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-AA43DD44",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0044-8fea27",
+    "kind": "reservation-refused",
+    "reservationId": "RES-8A560F52",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0045-1d4ab8",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-5399046C",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0046-63b24f",
+    "kind": "reservation-refused",
+    "reservationId": "RES-B4292E72",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0047-519d63",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-5CAB5816",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0048-693030",
+    "kind": "reservation-refused",
+    "reservationId": "RES-0B1E52D2",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0049-6c7089",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-BBFC5068",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0050-056d5a",
+    "kind": "reservation-refused",
+    "reservationId": "RES-13D0E750",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0051-cd9dce",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-C3B066BC",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0052-e051b3",
+    "kind": "reservation-refused",
+    "reservationId": "RES-F368C4F0",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0053-e8a08b",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-FA392DBD",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0054-4f9c7f",
+    "kind": "reservation-refused",
+    "reservationId": "RES-9C0338E8",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0055-8fce64",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-679B905E",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0056-1f9cfa",
+    "kind": "reservation-refused",
+    "reservationId": "RES-609BDF15",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0057-974aad",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-8E21D964",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0058-acc106",
+    "kind": "reservation-refused",
+    "reservationId": "RES-14624400",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0059-945a0f",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-6796B653",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0060-9e2cc4",
+    "kind": "reservation-refused",
+    "reservationId": "RES-903E6DD2",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0061-2575d7",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-C4C2668A",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0062-5cc930",
+    "kind": "reservation-refused",
+    "reservationId": "RES-8D9E5A2D",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0063-379958",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-4F524ED8",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0064-823f49",
+    "kind": "reservation-refused",
+    "reservationId": "RES-148A1A17",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0065-8ca31d",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-15B5D659",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0066-a966e3",
+    "kind": "reservation-refused",
+    "reservationId": "RES-C56F5159",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0067-175320",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-AD724E7C",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0068-f6ce46",
+    "kind": "reservation-refused",
+    "reservationId": "RES-D772352A",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0069-b96750",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-1158332A",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0070-324608",
+    "kind": "reservation-refused",
+    "reservationId": "RES-5F885950",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0071-d6908c",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-C0B8E7F9",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0072-f5216d",
+    "kind": "reservation-refused",
+    "reservationId": "RES-8D38C0FD",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0073-512193",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-45E60D56",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0074-b53522",
+    "kind": "reservation-refused",
+    "reservationId": "RES-042150F2",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0075-918d45",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-8A06D1F3",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0076-4b805b",
+    "kind": "reservation-refused",
+    "reservationId": "RES-E01E0E6A",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0077-1a3198",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-60B7585B",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0078-8f9f21",
+    "kind": "reservation-refused",
+    "reservationId": "RES-2781850A",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0079-dea415",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-04AC9A25",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0080-a59bdb",
+    "kind": "reservation-refused",
+    "reservationId": "RES-BF72B076",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0081-536aee",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-03F806A4",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0082-1c3939",
+    "kind": "reservation-refused",
+    "reservationId": "RES-C21747BD",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0083-a66635",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-814FD905",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0084-cdaba4",
+    "kind": "reservation-refused",
+    "reservationId": "RES-FD5F4716",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0085-7e5379",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-B272FC10",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0086-7a6a3a",
+    "kind": "reservation-refused",
+    "reservationId": "RES-8974B8FE",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0087-fb3685",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-46F5263D",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0088-60948d",
+    "kind": "reservation-refused",
+    "reservationId": "RES-E898B20A",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0089-a7df80",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-BA2C6FE1",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0090-b12f0d",
+    "kind": "reservation-refused",
+    "reservationId": "RES-50DEE30E",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0091-e9ebef",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-F03F63E3",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0092-ab674d",
+    "kind": "reservation-refused",
+    "reservationId": "RES-09759CC1",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0093-aec77c",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-AFA34EAD",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0094-589de8",
+    "kind": "reservation-refused",
+    "reservationId": "RES-3006A1F3",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0095-85ff86",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-6F987D12",
+    "stationId": "ST-07",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0096-1a4823",
+    "kind": "reservation-refused",
+    "reservationId": "RES-E852AAC3",
+    "stationId": "ST-02",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0097-01b0dd",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-7A7D666B",
+    "stationId": "ST-01",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0098-c4da31",
+    "kind": "reservation-refused",
+    "reservationId": "RES-83C11153",
+    "stationId": "ST-03",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  },
+  {
+    "eventId": "EVT-0099-5d611f",
+    "kind": "receipt-save-failed",
+    "reservationId": "RES-B73B3599",
+    "stationId": "ST-08",
+    "artifact": {
+      "asset": "app.9d6b7757.js",
+      "buildId": "9d6b7757",
+      "line": 1,
+      "column": 1
+    }
+  }
+]

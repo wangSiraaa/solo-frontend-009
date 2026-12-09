@@ -1,0 +1,12 @@
+node_modules/
+.syslibs/
+ubuntu-debs/
+/internal/faults.jsonl
+/internal/controls.json
+/internal/maps/
+/reports/*.local.json
+*.tmp
+probe_tmp.mjs
+.dbg.mjs
+.restest.mjs
+.browsertest.mjs
